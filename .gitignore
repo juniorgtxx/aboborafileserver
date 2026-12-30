@@ -1,0 +1,26 @@
+# Artefatos de compilação
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Binários gerados
+*.xex
+*.elf
+*.map
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+*~
+
+# Configurações de editores
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
